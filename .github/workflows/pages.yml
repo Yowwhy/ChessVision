@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: unzip -q ChessVision_Quellcode_v3.5.0_R4H6.zip -d application
+      - run: unzip -q ChessVision_Quellcode_v3.5.1_S7K2.zip -d application
       - uses: actions/setup-node@v5
         with:
           node-version: '24'
